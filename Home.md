@@ -1,1 +1,5 @@
+# Code of Conduct Wiki
+
 Welcome to the Code-of-Conduct wiki!
+
+[Here's an article](https://help.github.com/articles/about-github-wikis/) about how to edit the Wiki.
